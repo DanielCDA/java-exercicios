@@ -1,20 +1,94 @@
-# Repositório de Exercícios em Java
+# Java Exercises & Projects
 
-Este repositório foi criado para organizar e documentar minha jornada de aprendizado em **Java**.  
-Aqui você encontrará exercícios práticos, exemplos de código e pequenos projetos que refletem minha evolução no curso.
+A practical collection of Java exercises and projects documenting my journey in software development. This repository brings together programming fundamentals, object-oriented programming, collections, functional programming, and hands-on applications.
 
-## 🎯 Objetivos
-- Consolidar conceitos fundamentais de Java (variáveis, loops, arrays, etc.)
-- Praticar **Programação Orientada a Objetos** (POO) com exemplos de herança, polimorfismo e encapsulamento
-- Desenvolver mini-projetos aplicados à realidade angolana, como sistemas de gestão e cálculos em Kwanza (Kz)
-- Criar uma base de código organizada e reutilizável para futuros projetos maiores
+## Overview
 
-## 📂 Estrutura
-- **fundamentos/** → exercícios básicos
-- **poo/** → conceitos de orientação a objetos
-- **colecoes/** → uso de List, Set e Map
-- **projetos/** → mini-aplicações práticas
-- **testes/** → exercícios de revisão e testes automatizados
+The purpose of this repository is to strengthen my Java programming skills through consistent practice, problem-solving, and practical implementation.
 
-## 🚀 Motivação
-Este repositório é parte da minha formação em Java e também serve como portfólio para mostrar minha dedicação e capacidade de aplicar tecnologia em contextos reais de Angola.
+It includes:
+
+- Java fundamentals and programming logic.
+- Object-Oriented Programming (OOP).
+- Encapsulation, inheritance, abstraction, and polymorphism.
+- Java Collections Framework.
+- Generics, lambda expressions, and functional interfaces.
+- Exception handling and Stream API.
+- Practical projects focused on real-world scenarios.
+
+## Repository Structure
+
+```text
+java-exercicios/
+├── Exercio/
+├── Fundamentos/
+├── POO/
+├── colecoes/
+├── projects/
+│   └── library-management/
+│       ├── pom.xml
+│       └── src/
+│           ├── main/java/
+│           └── test/java/
+├── .github/
+│   └── workflows/
+└── .gitignore
+```
+
+## Featured Project
+
+### Library Management System
+
+A console-based application designed to manage a library's collection and lending operations.
+
+**Features:**
+- Book, DVD, and magazine management.
+- User registration.
+- Borrowing and returning operations.
+- Loan deadlines and overdue tracking.
+- Automated unit tests with JUnit 5.
+
+**Technologies:**
+- Java 17
+- Apache Maven
+- JUnit 5
+- GitHub Actions
+
+## Getting Started
+
+### Requirements
+
+- Java Development Kit (JDK) 17 or later.
+- Apache Maven.
+- Git.
+
+### Run the tests
+
+Navigate to the library project directory:
+
+```bash
+cd projects/library-management
+mvn test
+```
+
+To package the project:
+
+```bash
+mvn clean package
+```
+
+## Learning Goals
+
+This repository reflects my ongoing development as a software developer. My focus is on writing clean, maintainable code, understanding core programming concepts, and building practical applications.
+
+## Author
+
+**Daniel Delgado**
+
+Software Development Student | Java Developer in Progress
+
+GitHub: [DanielCDA](https://github.com/DanielCDA)
+
+---
+
+*Learning by building, improving through practice, and growing one project at a time.*
